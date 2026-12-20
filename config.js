@@ -19,7 +19,7 @@ window.INVITE_CONFIG = {
   direction: "ltr",
 
   /* One or two names. Two names are joined by `nameJoiner`. */
-  names: ["Anmol", "Himanshi"],
+  names: ["Himanshi", "Anmol"],
   nameJoiner: "&",
 
   /* ---------------------------------------------------------------- EVENT */
